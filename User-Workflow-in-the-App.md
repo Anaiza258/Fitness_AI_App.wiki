@@ -29,3 +29,8 @@ Users can input details about their meals, and the app evaluates whether the foo
 * **Exercise Recommendations:** Personalized exercise videos are suggested to complement the meal analysis and support the user’s health goals.
 * **Interactive Chatbot:** A chatbot is available for further discussion about the meal analysis or recommended diet plans, offering a personalized and interactive experience.
 
+***
+## Developer’s Guide: Workflow Overview
+
+
+
