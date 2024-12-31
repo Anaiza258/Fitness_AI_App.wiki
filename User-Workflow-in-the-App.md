@@ -32,5 +32,54 @@ Users can input details about their meals, and the app evaluates whether the foo
 ***
 ## Developer’s Guide: Workflow Overview
 
+### Diet Plan Generation
+* User submits health details.
+* Backend calls the LLM for processing.
+* Personalized diet plan is generated and sent to the frontend.
+* Once the diet plan is generated, users can access three key features:
+> Image analyzer: The frontend sends the uploaded image to the backend using an AJAX request, where the backend processes the image using the LLM and returns the analysis result.        
+> Exercise videos Recommendations: The backend generates personalized exercise video recommendations based on user details and analysis results, sending them back to the frontend for display.   
+> Chatbot for discussion: The backend powers the chatbot, processing user queries and providing personalized responses by interacting with the LLM.
+
+### Meal Analysis
+* User uploads a meal image and provides details.
+* LLM analyzes the image and details.
+* Result and recommendations are sent back to the user.
+
+### Report Analysis
+* User uploads a medical report.
+* LLM extracts insights and analyzes the data.
+* A chatbot enables interactive discussions about the report.
+
+
+## Tech Stack 
+### 1. Front-End
+
+* **Frameworks:** Bootstrap 
+* **styling:** CSS, Bootstrap
+* **APIs:** Fetch or AJAX for API calls
+
+### 2. Back-End
+* **Framework:** Flask 
+* **Programming Language:** Python
+
+### LLM (Large Language Model)
+> Google Gemini Model(gemini-1.5-flash) via API KEY 
+
+## Data Flow
+
+**Diet Plan Generation:**
+
+User submits health details → Backend calls LLM → Personalized diet plan generated → Sent to frontend.
+
+**Meal Analysis:**
+
+User add details and  uploads meal image → LLM analyzes → Result sent back → Exercise videos recommended → Chatbot available for further discussion.
+
+**Report Analysis:**
+
+User uploads medical report → LLM extracts insights → Chatbot opens for detailed discussions.
+
+
 
 
