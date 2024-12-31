@@ -66,6 +66,7 @@ Users can input details about their meals, and the app evaluates whether the foo
 
 ### LLM (Large Language Model)
 > Google Gemini Model(gemini-1.5-flash) via API KEY 
+[Gemini Models](https://ai.google.dev/gemini-api/docs/models/gemini)
 
 ## Data Flow
 
