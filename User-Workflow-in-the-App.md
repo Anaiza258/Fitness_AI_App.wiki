@@ -58,6 +58,7 @@ Users can input details about their meals, and the app evaluates whether the foo
 * **Frameworks:** Bootstrap 
 * **styling:** CSS, Bootstrap
 * **APIs:** Fetch or AJAX for API calls
+* **Programming Language:** Javascript
 
 ### 2. Back-End
 * **Framework:** Flask 
