@@ -42,6 +42,27 @@ Make confident food choices with our innovative meal analysis feature.
 
 * **Chatbot Assistance**  Helps to make their health better
 
+## App Usage Flow
+### Feature Walkthrough
+**Personalized Diet Plan Generation** 
+* **Fill out the provided form** with your health details to receive a personalized diet plan tailored to your specific needs.
+* **Receive exercise video recommendations** aligned with your diet plan to support a healthier lifestyle.
+* **Upload an image** of your meal to analyze whether it aligns with your health condition. The app provides insights into whether the food is healthy for you.
+* **Use the chatbot** for personalized discussions about your diet plan or meal images. This interactive feature ensures users can get detailed, tailored guidance.
+
+**Medical Report Analysis**
+* Users can upload an image of their medical report directly in the app.
+* The app provides a dedicated chatbot designed to analyze and discuss the report with the user.
+* **Through the chatbot**, users receive personalized guidance related to their medical report, ensuring clarity and actionable insights.
+
+**Meal Analyzer**
+* Users can upload an image of their meal along with filling out a form to provide details about their health condition.
+* The app analyzes the meal based on the provided health information and offers insights on whether the meal is suitable for the user’s health.
+* **Exercise Recommendations:** Personalized exercise videos are suggested to complement the meal analysis and support the user’s health goals.
+* **Interactive Chatbot:** A chatbot is available for further discussion about the meal analysis or recommended diet plans, offering a personalized and interactive experience.
+
+***
+
 ## Technical Architecture
 
 ### Technology Stack
