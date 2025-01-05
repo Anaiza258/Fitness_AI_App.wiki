@@ -6,41 +6,12 @@ Welcome to the AI-Powered Meal Planner documentation! Our application harnesses 
 
 <img width="818" alt="image" src="https://github.com/user-attachments/assets/a3e32b32-1fd0-4c7f-8a7f-2fcfc951d0b9" />
 
-### 🏥 Smart Medical Report Analysis
-
-Transform complex medical data into actionable insights.
-
-*  **Upload & Analyze:** Securely upload medical reports through our intuitive interface
-
-*  **Instant Insights:** Receive comprehensive analysis of your health markers
-
-*  **Interactive Discussion:** Engage with our specialized medical chatbot for deeper understanding
-
-### 🥗 Personalized Diet Planning
-
-Every body is unique, and so should be every diet plan. Our AI engine creates tailored meal plans that adapt to your specific health needs:
-
-* **Health-First Approach:** Custom plans for various conditions including diabetes, hypertension, and weight management
-
-*  **Exercise Integration:** Complementary workout recommendations that sync with your dietary goals
-
-*  **Meal Analysis:**  Analysis of meal base on user details tells user either this healthy or not.
-
-*  **Chatbot Interaction:**  For discussing the food analysis and diet plan related queries.
-
-### 🍽️ Real-Time Meal Analysis
-
-Make confident food choices with our innovative meal analysis feature.
-
-* **Visual Analysis:** Simply snap a photo of your meal
-
-* **Instant Feedback:** Get immediate insights on nutritional value and suitability
-
-* **Health Compatibility:** Understand how each meal aligns with your health conditions
-
-* **Exercise Integration:** Complementary workout recommendations that sync with your dietary goals
-
-* **Chatbot Assistance**  Helps to make their health better
+* ### 🏥 Medical Report Analysis
+It help users to discuss their medical reports.It analyzes the information to offer insights that can guide users in understanding their health better.
+* ### 🥗 Personalized Diet Plan Generation
+Users can get a diet plan customized according to their health conditions. Whether it’s managing weight, controlling blood sugar, or maintaining overall fitness.
+* ### 🍽️ Meal Analysis for Health
+Users can input details about their meals, and the app evaluates whether the food is suitable for their health condition. 
 
 ## App Usage Flow
 ### Feature Walkthrough
@@ -62,37 +33,59 @@ Make confident food choices with our innovative meal analysis feature.
 * **Interactive Chatbot:** A chatbot is available for further discussion about the meal analysis or recommended diet plans, offering a personalized and interactive experience.
 
 ***
+## Developer’s Guide: Workflow Overview
 
-## Technical Architecture
+### Diet Plan Generation
+* User submits health details.
+* Backend calls the LLM for processing.
+* Personalized diet plan is generated and sent to the frontend.
+* Once the diet plan is generated, users can access three key features:
+> Image analyzer: The frontend sends the uploaded image to the backend using an AJAX request, where the backend processes the image using the LLM and returns the analysis result.        
+> Exercise videos Recommendations: The backend generates personalized exercise video recommendations based on user details and analysis results, sending them back to the frontend for display.   
+> Chatbot for discussion: The backend powers the chatbot, processing user queries and providing personalized responses by interacting with the LLM.
 
-### Technology Stack
+### Meal Analysis
+* User uploads a meal image and provides details.
+* LLM analyzes the image and details.
+* Result and recommendations are sent back to the user.
 
-**Frontend**
+### Report Analysis
+* User uploads a medical report.
+* LLM extracts insights and analyzes the data.
+* A chatbot enables interactive discussions about the report.
 
-* **Framework:** Bootstrap
-* **Styling:** Modern CSS with Bootstrap enhancements
-* **Interactivity:** JavaScript with AJAX for seamless API interactions
-* **Responsiveness:** Mobile-first design principles
 
-**Backend**
+## Tech Stack 
+### 1. Front-End
 
+* **Frameworks:** Bootstrap 
+* **styling:** CSS, Bootstrap
+* **APIs:** Fetch or AJAX for API calls
+
+### 2. Back-End
 * **Framework:** Flask 
 * **Programming Language:** Python
-* **AI Engine:** Google Gemini Model (gemini-1.5-flash) [Google AI Studio](https://aistudio.google.com/prompts/new_chat)
 
-## Data Flow Architecture
+### LLM (Large Language Model)
+> Google Gemini Model(gemini-1.5-flash) via API KEY 
 
-### Diet Plan Generation 
+## Data Flow
+
+**Diet Plan Generation:**
 
 User submits health details → Backend calls LLM → Personalized diet plan generated → Sent to frontend.
 
-### Meal Analysis 
+**Meal Analysis:**
 
-User add details and uploads meal image → LLM analyzes → Result sent back → Exercise videos recommended → Chatbot available for further discussion.
+User add details and  uploads meal image → LLM analyzes → Result sent back → Exercise videos recommended → Chatbot available for further discussion.
 
-### Report Analysis 
+**Report Analysis:**
 
 User uploads medical report → LLM extracts insights → Chatbot opens for detailed discussions.
+
+
+
+
 
 ## Mobile Experience
 
